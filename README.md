@@ -1,4 +1,4 @@
-# Gama Prabowo
+# Gama
 
 **QA Engineer · Product Owner / Product Engineer · AI Enthusiast**
 
